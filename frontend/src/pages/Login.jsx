@@ -12,7 +12,7 @@ export default function Login() {
 
     console.log("SUCCESS:", res.data);
 
-    localStorage.setItem("token", res.data.accessToken);
+    localStorage.setItem("token", res.data.token);
     navigate("/dashboard");
 
   } catch (err) {
